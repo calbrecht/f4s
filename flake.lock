@@ -28,11 +28,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795811855,
-        "narHash": "sha256-Xw0YEAWhvDyR3ZArQeDUNTmkiaGU7uUGkoj0TcNfjxM=",
+        "lastModified": 1795813659,
+        "narHash": "sha256-f8cc9itUKJLGKnxofuaN0ahHUUPff4QaH2av4nsXi+4=",
         "owner": "calbrecht",
         "repo": "f4s-emacs",
-        "rev": "1affd75b3cfef46a21ffab149266d0b249f877a3",
+        "rev": "27ff8ad7663f832dfb67bfa5484765ac1cff1867",
         "type": "github"
       },
       "original": {
@@ -513,11 +513,11 @@
         "treefmt-nix": "treefmt-nix_3"
       },
       "locked": {
-        "lastModified": 1795811830,
-        "narHash": "sha256-Oxh/O+Yej3rXZJHrQgyD1N4LsYT1D43SAM8a2QxBJqY=",
+        "lastModified": 1795811913,
+        "narHash": "sha256-4UMcpFYivd4lxLXrflMSK42ATd65m0MlvYtSFxVlb9E=",
         "owner": "calbrecht",
         "repo": "f4s-nodejs",
-        "rev": "fd5396cb9edc8a8d06df12b778f34ac289501e00",
+        "rev": "9b1127b791c5cb7af5977277e958c7461c713661",
         "type": "github"
       },
       "original": {
