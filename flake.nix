@@ -22,6 +22,8 @@
     nixpkgs.url = "github:nixos/nixpkgs";
     nodejs.url = "github:calbrecht/f4s-nodejs";
     nodejs.inputs.nixpkgs.follows = "nixpkgs";
+    pinentry-layer.url = "git+file:/f4s/pinentry-layer";
+    pinentry-layer.inputs.nixpkgs.follows = "nixpkgs";
     rust-overlay.url = "github:oxalica/rust-overlay";
     rust-overlay.inputs.nixpkgs.follows = "nixpkgs";
     #rust.url = "github:calbrecht/f4s-rust";
@@ -69,6 +71,7 @@
             #top.config.flake.overlays.firefox-nightly
             (final: prev: {
               launcher = inputs.launcher.packages.x86_64-linux.default;
+              pinentry-layer = inputs.pinentry-layer.packages.x86_64-linux.default;
               vscode = prev.vscode-with-extensions.override {
                 vscodeExtensions = with prev.vscode-extensions; [ ms-vsliveshare.vsliveshare ];
               };
