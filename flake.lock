@@ -569,11 +569,11 @@
         "treefmt-nix": "treefmt-nix_4"
       },
       "locked": {
-        "lastModified": 1795880008,
-        "narHash": "sha256-apEIRSaH3u9V4xzob84It5TmjUHvE/g4s2hN/NMTkNw=",
+        "lastModified": 1795881850,
+        "narHash": "sha256-G29DWCbmCloF+Ikkb6GQmW2EIYtAv/GfeOZT9LRxo3M=",
         "ref": "refs/heads/main",
-        "rev": "f7da7f1d857e058638520fc5d63f24e139b1bb25",
-        "revCount": 5,
+        "rev": "a63d580a5c3b613581b7205eaedc2705e702b13c",
+        "revCount": 6,
         "type": "git",
         "url": "file:/f4s/pinentry-layer"
       },
