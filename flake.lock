@@ -28,11 +28,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795862680,
-        "narHash": "sha256-RRkJT2ItywnH8zIR0okD+eZVktcxQc+1feUVC7sYv3I=",
+        "lastModified": 1795885848,
+        "narHash": "sha256-Qt2nMsjpOlSkt1nvne0vC8etqac+2/6mPW91182HciM=",
         "owner": "calbrecht",
         "repo": "f4s-emacs",
-        "rev": "46741802c2ca5ad828c8075475ad52684596c855",
+        "rev": "fd14a669a515bae40881edc6d78f22a833dc2912",
         "type": "github"
       },
       "original": {
@@ -50,11 +50,11 @@
         "nixpkgs-stable": "nixpkgs-stable"
       },
       "locked": {
-        "lastModified": 1795850262,
-        "narHash": "sha256-GvQQ+GXuLGWjpDxr9bP4D4QKksLutCa5F1g8JqTNPEQ=",
+        "lastModified": 1795884078,
+        "narHash": "sha256-V2NQjhz5eLdK6b0kiIiZ6oiiCQYckmtY/uzmtWESshA=",
         "owner": "nix-community",
         "repo": "emacs-overlay",
-        "rev": "0a34f1e1afa9308f294859e7f9cf86b0908dce85",
+        "rev": "7d6eb93ea9d202d4f6bdb2f9c053cbd348b99b92",
         "type": "github"
       },
       "original": {
@@ -569,11 +569,11 @@
         "treefmt-nix": "treefmt-nix_4"
       },
       "locked": {
-        "lastModified": 1795881850,
-        "narHash": "sha256-G29DWCbmCloF+Ikkb6GQmW2EIYtAv/GfeOZT9LRxo3M=",
+        "lastModified": 1795885503,
+        "narHash": "sha256-DHz28HvbQ4u3hCPHnzZsCnkV3L1M5eGiT05c4MRk8dM=",
         "ref": "refs/heads/main",
-        "rev": "a63d580a5c3b613581b7205eaedc2705e702b13c",
-        "revCount": 6,
+        "rev": "b44964584eb5528c07b9009628a5d8795bf767c9",
+        "revCount": 8,
         "type": "git",
         "url": "file:/f4s/pinentry-layer"
       },
